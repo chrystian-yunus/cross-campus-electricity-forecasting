@@ -1,0 +1,25 @@
+model_name: ltg
+input_length: 48
+horizon: 6
+hidden_dim: 64
+latent_dim: 32
+alpha: 0.5
+encoder_type: tcn
+decoder_type: tcn
+residual_forecast: true
+use_specific_in_forecast: false
+specific_dropout: 0.3
+specific_scale: 0.0
+tcn_kernel_size: 5
+tcn_dilations:
+  - 1
+  - 2
+  - 4
+  - 8
+beta_start: 0.0
+beta_max: 0.1
+beta_warmup: 8
+lambda_reg: 0.05
+lambda_aux: 0.05
+domain_margin: 1.0
+kernel_size: 9

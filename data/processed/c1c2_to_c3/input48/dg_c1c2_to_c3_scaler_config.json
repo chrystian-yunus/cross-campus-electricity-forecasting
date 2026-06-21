@@ -1,0 +1,49 @@
+{
+  "experiment": "domain_generalization_c1c2_to_c3",
+  "source_train_campuses": [
+    "1",
+    "2"
+  ],
+  "target_test_campus": "3",
+  "electricity_col": "y_electricity_repaired_clean",
+  "weather_features": [
+    "air_temperature",
+    "apparent_temperature",
+    "relative_humidity",
+    "dew_point_temperature"
+  ],
+  "calendar_features": [
+    "is_holiday",
+    "is_semester",
+    "is_exam"
+  ],
+  "time_features": [
+    "hour_sin",
+    "hour_cos",
+    "dayofweek_sin",
+    "dayofweek_cos",
+    "is_weekend"
+  ],
+  "normalization": "z_score",
+  "scaler_fit_scope": "Campus 1 + Campus 2 train split only",
+  "train_ratio": 0.8,
+  "train_min_time": "2021-01-01 00:00:00",
+  "train_max_time": "2021-09-03 17:00:00",
+  "common_start": "2021-01-08 00:00:00",
+  "common_end": "2021-11-02 11:00:00",
+  "train_val_cutoff": "2021-09-03 18:00:00",
+  "y_mean": 46.9477310617817,
+  "y_std": 49.117238561196295,
+  "weather_mean": {
+    "air_temperature": 14.318388511317469,
+    "apparent_temperature": 12.606081655048603,
+    "relative_humidity": 76.44128518528001,
+    "dew_point_temperature": 9.446474117455999
+  },
+  "weather_std": {
+    "air_temperature": 6.113924584112612,
+    "apparent_temperature": 6.518835748187871,
+    "relative_humidity": 20.987057618673553,
+    "dew_point_temperature": 3.865554204428826
+  }
+}

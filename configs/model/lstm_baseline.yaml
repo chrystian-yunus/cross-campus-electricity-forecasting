@@ -1,0 +1,9 @@
+model_name: lstm_baseline
+input_length: 48
+horizon: 6
+hidden_dim: 128
+num_layers: 2
+dropout: 0.2
+future_hidden: 64
+hist_input_dim: 13
+future_input_dim: 8

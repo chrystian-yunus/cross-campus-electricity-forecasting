@@ -1,0 +1,21 @@
+dataset_name: c1c2_to_c3_input48
+base_dir: data/processed/c1c2_to_c3/input48
+npz_prefix: dg_c1c2_to_c3_sequence_input48_h6_weather_calendar_time
+scaler_file: dg_c1c2_to_c3_scaler_config.json
+splits:
+  - train
+  - val
+  - test
+input_length: 48
+horizon: 6
+n_domains: 2
+n_weather: 4
+n_cal: 3
+n_time: 5
+raw_expected_samples:
+  train: 166842
+  val: 7611
+  test: 2954
+downsample_train_c1: true
+train_c1_target: 28124
+downsample_seed: 42

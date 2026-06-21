@@ -1,0 +1,17 @@
+experiment_name: ltg_c1c2_to_c3_input48
+data_config: configs/data/c1c2_to_c3_input48.yaml
+model_config: configs/model/ltg.yaml
+output_dir: outputs
+seed: 42
+batch_size: 64
+num_workers: 2
+pin_memory: true
+drop_last: false
+lr_s1: 0.0001
+lr_s2_head: 0.0002
+lr_s2_enc: 0.00002
+epochs_s1: 15
+epochs_s2: 20
+patience: 5
+grad_clip: 0.5
+rho: 0.005

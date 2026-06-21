@@ -1,0 +1,15 @@
+experiment_name: lstm_c1c2_to_c3_input48
+data_config: configs/data/c1c2_to_c3_input48.yaml
+model_config: configs/model/lstm_baseline.yaml
+output_dir: outputs
+seed: 42
+batch_size: 64
+num_workers: 2
+pin_memory: true
+drop_last: false
+epochs: 20
+patience: 5
+learning_rate: 0.001
+weight_decay: 0.00001
+grad_clip: 1.0
+use_domain_balanced_loss: true
